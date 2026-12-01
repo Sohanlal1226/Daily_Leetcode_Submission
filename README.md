@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0342-power-of-four) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -319,4 +321,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/3364-minimum-positive-sum-subarray) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
