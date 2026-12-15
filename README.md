@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0073-set-matrix-zeroes) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -346,4 +348,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0128-longest-consecutive-sequence) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
