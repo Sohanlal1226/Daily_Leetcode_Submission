@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0283-move-zeroes) |
+| [0876-middle-of-the-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -362,4 +363,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
