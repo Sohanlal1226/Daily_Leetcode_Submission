@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0125-valid-palindrome) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0283-move-zeroes) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0128-longest-consecutive-sequence) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0217-contains-duplicate) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0876-middle-of-the-linked-list) |
