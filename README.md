@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0048-rotate-image) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0342-power-of-four) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0002-add-two-numbers) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
