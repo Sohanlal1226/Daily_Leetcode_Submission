@@ -430,4 +430,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/2104-sum-of-subarray-ranges) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/Sohanlal1226/Daily_Leetcode_Submission/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
